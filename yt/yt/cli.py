@@ -36,7 +36,7 @@ def create_output(html_path, mp3_path, segments) -> None:
         segments[i]["time"] = format_duration(segments[i]["start"])
 
     env = Environment(
-        loader=FileSystemLoader("/Users/admin/gh/tools/yt/data/"),
+        loader=FileSystemLoader("/Users/admin/gh/software/tools/yt/data/"),
         autoescape=True
     )
     template = env.get_template("template.html")
